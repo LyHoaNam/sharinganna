@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "anna's tool",
+  "short_name": "anna",
+  "description": "tools to to help you inspect web pages",
+  "permissions": ["scripting", "sidePanel", "tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_icon": {
+      "16": "/images/icon_16.png",
+      "32": "/images/icon_32.png",
+      "48": "/images/icon_48.png",
+      "128": "/images/icon_128.png"
+    },
+    "default_title": "Open Anna's Tool"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "/images/icon_16.png",
+    "32": "/images/icon_32.png",
+    "48": "/images/icon_48.png",
+    "128": "/images/icon_128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  }
+}
